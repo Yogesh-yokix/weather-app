@@ -48,7 +48,7 @@ async function send(){
 
 async function imageSelector(image,des){
     let img = document.querySelector('.png')
-    img.src =`./images/${image}.png`
+    img.src =`./images/${image.toLowerCase()}.png`
     
 
     document.querySelector('.temp-description').innerHTML = des
