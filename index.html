@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    
+        <div class="popup-content">
+            <p class="popup-message">Please enter your location.</p>
+            <button class="popup-close" onclick="closePopup()">Close</button>
+        </div>
+    
+
+    <div class="container">
+
+        <div class="search-div">
+
+            <input type="text" class="search-input" id="search-input" placeholder="Search for a country...">
+            <button class="search-button" onclick="send()">Search</button>
+
+        </div>
+
+        <div class="image">
+            <img class="png" src="./images/clear.png" alt="clear">
+        </div>
+
+        <div class="temp">
+            <p class="temp-value" id="temp">--</p>
+            <p class="temp-description">---</p>
+        </div>
+
+        <div class="speed-hum">
+            <div class="speed">
+                <img src="./images/humidity.png" alt="humidity" >
+                <p id="hum">--</p>
+                <p>Humidity</p> 
+            </div>
+
+            <div class="wind">
+                <img src="./images/wind.png" alt="wind" >
+                <p id="speed">--</p>
+                <p>Wind Speed</p>
+            </div>
+        </div>
+
+    </div>
+
+
+    <script src="app.js"></script>
+</body>
+</html>

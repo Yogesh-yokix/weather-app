@@ -1,0 +1,124 @@
+*{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0px;
+    padding: 0px;
+}
+:root{
+    --primary-color: linear-gradient(135deg, #0ccc8c , #0a2fd8)
+
+}
+.container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    gap: 20px;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #0ccc8c , #0a2fd8 );
+
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    flex-direction: column;
+
+}
+/* search bar style */
+.search-div{
+    width: 100%;
+}
+.search-input{
+    padding: 10px;
+    border: none;
+    outline: none;
+    border-radius: 50px;
+    width: calc(80%-25px);
+}
+
+.search-button{
+    padding: 10px 20px;
+    background-color: whitesmoke;
+    color: black;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    width: calc(20%-25px);
+    
+}
+
+/* weather icon style */
+.png{
+    height: 150px;
+    width: 150px;
+}
+
+/* speed and humidity style */
+
+.speed-hum{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+.speed, .wind{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.speed img, .wind img{
+    margin-bottom: 20px;
+}
+.speed p, .wind p{
+    color: whitesmoke;
+}
+
+/* temperature style*/
+
+.temp p{
+    color: whitesmoke;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.temp-value{
+    font-size: 3rem;
+}
+
+/* pop up */
+
+.popup-content{
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    align-items: center;
+    padding: 10px;
+    gap: 10px;
+    border-radius: 15px;
+    outline: 2px solid black;
+    position: fixed;
+    visibility: hidden;
+    font-size: 1.2rem;
+    font-family: sans-serif;    
+    
+}
+
+.popup-close{
+    max-width: 50%;
+    color: white;
+    background-color: red;
+    border: none;
+    outline: none;
+    padding: 10px;
+    border-radius: 10px;
+    font-size: 1.2rem;
+    
+}
+
+.popup-close:hover{
+    background-color: green;
+
+}
+
